@@ -1,0 +1,1 @@
+Another name for Ethereum ERC20 token
