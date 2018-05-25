@@ -2,11 +2,13 @@ This article will explain what is **pure** function in Javascript.
 
 ***
 ## What is a "pure" function?
-A pure function doesn’t depend on and doesn’t modify the states of variables out of its scope.
+* A pure function doesn’t depend on and doesn’t modify the states of variables out of its scope.
 
-Concretely, that means a pure function **always returns the same result** given **same parameters**. Its execution doesn’t depend on the state of the system.
+* Concretely, that means a pure function **always returns the same result** given **same parameters**. 
 
-**NO SIDEEFFECT**
+* Its execution doesn’t depend on the **state/data/changes** of outside system.
+
+* **NO SIDEEFFECT**
 
 Pure functions are a pillar of **functional programming**.
 
