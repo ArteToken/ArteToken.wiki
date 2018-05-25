@@ -62,4 +62,10 @@ This is pretty ugly code though! Notice that there is a large chunk of code repe
 ```
 This new version is also easier to change if the formula for pen pricing changes because the formula is written in only one place instead of two.
 
-After homework 1, we expect you to use helper functions to reuse repeated computations and to improve the readability of your code.
+
+***
+## Summary
+Whenever you see the same computation multiple times in a program, you should create a separate (helper) function for that computation and call that function instead. This
+
+* makes the program easier to read (because the function has a descriptive name)
+* lets you edit the program in only one place if something changes
