@@ -13,7 +13,7 @@ This is intended as a quick reference and showcase.
 [Horizontal Rule](#hr)  
 [Line Breaks](#lines)  
 [YouTube Videos](#videos)  
-
+[Mathematics](#maths)  
 <a name="headers"/>
 
 ## Headers
@@ -406,5 +406,10 @@ Or, in pure Markdown, but losing the image sizing and border:
 Referencing a bug by #bugID in your git commit links it to the slip. For example #1. 
 
 ---
+
+## Mathmatics
+\cos (2\theta) = \cos^2 \theta - \sin^2 \theta
+<a name="maths"/>
+
 
 License: [CC-BY](https://creativecommons.org/licenses/by/3.0/)
