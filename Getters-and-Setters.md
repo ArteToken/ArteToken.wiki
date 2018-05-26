@@ -37,3 +37,4 @@ And I'm giving you four choices here, which of the below is a getter method for 
      return self.wheels
 
 ```
+So getter method is something that's going to get a data attribute. A method is really just a function. So of course, we're going to have def. get_wheels is a good name for it. Since it's a method for this class, we have to have self in the parameters. So we know it's going to be between C and D. And so then what are we going to return? The first one's going to return wheels, which, in this particular case, is just going to be a variable that we haven't defined, but it's a variable. A getter returns a data attribute of a particular instance. So we actually have to say self dot, if we want to return a data attribute of an instance, as opposed to just a regular variable. So the correct answers is D.
