@@ -414,6 +414,9 @@ Referencing a bug by #bugID in your git commit links it to the slip. For example
 ![equation](http://latex.codecogs.com/gif.latex?Concentration%3D%5Cfrac%7BTotalTemplate%7D%7BTotalVolume%7D)  
 ```
 [Please refer to Codecogs Website for detail latex equation](https://www.codecogs.com/eqnedit.php)
+[Please refer to Codecogs Website for detail latex equation](https://latex.codecogs.com/)
+
 ![equation](http://latex.codecogs.com/gif.latex?Concentration%3D%5Cfrac%7BTotalTemplate%7D%7BTotalVolume%7D)  
+
 
 License: [CC-BY](https://creativecommons.org/licenses/by/3.0/)
