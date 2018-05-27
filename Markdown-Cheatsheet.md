@@ -410,6 +410,9 @@ Referencing a bug by #bugID in your git commit links it to the slip. For example
 ## Mathmatics
 \cos (2\theta) = \cos^2 \theta - \sin^2 \theta
 <a name="maths"/>
-
+```
+![equation](http://latex.codecogs.com/gif.latex?Concentration%3D%5Cfrac%7BTotalTemplate%7D%7BTotalVolume%7D)  
+```
+![equation](http://latex.codecogs.com/gif.latex?Concentration%3D%5Cfrac%7BTotalTemplate%7D%7BTotalVolume%7D)  
 
 License: [CC-BY](https://creativecommons.org/licenses/by/3.0/)
